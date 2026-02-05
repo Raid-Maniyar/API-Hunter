@@ -1,0 +1,33 @@
+.home-container {
+  padding: 30px;
+  background: linear-gradient(135deg, #0f172a, #111827);
+  min-height: 100vh;
+  color: fff3b0;
+}
+
+.title {
+  text-align: center;
+  font-size: 26px;
+  margin-bottom: 50px;
+  color: #e5e5e5;
+}
+
+h2{
+  color: #e5e5e5;
+}
+.form-card {
+  background: #14213d;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.4);
+  max-width: 1000px;
+  margin: 0 auto 80px;
+  text-align: center;
+}
+
+.product-grid {
+  margin-top: 25px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 15px;
+}

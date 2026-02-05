@@ -1,0 +1,30 @@
+.product-card {
+  background: #14213d;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0px 6px 15px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  transition: 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-card h3 {
+  color: #fff3b0;
+}
+
+.product-card p {
+  color: #e5e5e5;
+}
+
+.product-card button {
+  margin-top: 10px;
+  padding: 8px 12px;
+  background: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
